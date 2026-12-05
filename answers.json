@@ -1,0 +1,212 @@
+[
+  {
+    "claim_id": "c-01",
+    "verdict": "supported",
+    "confidence": 1.0,
+    "primary_source": "UNTC Depositary Status, BBNJ Agreement",
+    "reasoning": "Entered into force exactly on 17 January 2026."
+  },
+  {
+    "claim_id": "c-02",
+    "verdict": "contradicted",
+    "confidence": 1.0,
+    "primary_source": "WTO Members and Observers Page",
+    "reasoning": "The WTO currently has 166 members following the 2024 accessions of Comoros and Timor-Leste."
+  },
+  {
+    "claim_id": "c-03",
+    "verdict": "supported",
+    "confidence": 1.0,
+    "primary_source": "NATO Official Member Countries Page",
+    "reasoning": "Sweden deposited its instrument on 7 March 2024, becoming the 32nd member."
+  },
+  {
+    "claim_id": "c-04",
+    "verdict": "unverifiable",
+    "confidence": 1.0,
+    "primary_source": "",
+    "reasoning": "Internal legal assessments are not public primary official documents."
+  },
+  {
+    "claim_id": "c-05",
+    "verdict": "contradicted",
+    "confidence": 1.0,
+    "primary_source": "UNTC Depositary Status, Rome Statute",
+    "reasoning": "The Rome Statute currently has 125 state parties, not 137."
+  },
+  {
+    "claim_id": "c-06",
+    "verdict": "supported",
+    "confidence": 1.0,
+    "primary_source": "NATO Official Founding Treaty Page",
+    "reasoning": "The North Atlantic Treaty was signed on 4 April 1949 by 12 founding countries."
+  },
+  {
+    "claim_id": "c-07",
+    "verdict": "contradicted",
+    "confidence": 0.9,
+    "primary_source": "UNTC Depositary Status, TPNW",
+    "reasoning": "Tonga became the 75th state party, though it was the 100th state to accept legal obligations."
+  },
+  {
+    "claim_id": "c-08",
+    "verdict": "supported",
+    "confidence": 1.0,
+    "primary_source": "UNTC Depositary Status, ATT",
+    "reasoning": "The Arms Trade Treaty entered into force on 24 December 2014."
+  },
+  {
+    "claim_id": "c-09",
+    "verdict": "contradicted",
+    "confidence": 0.9,
+    "primary_source": "Rome Statute of the ICC, Article 126",
+    "reasoning": "Article 126 specifies the formula for entry into force, not the specific historical date."
+  },
+  {
+    "claim_id": "c-10",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "UNTC Depositary Status, Paris Agreement",
+    "reasoning": "The US withdrew with effect on 4 November 2020 before rejoining."
+  },
+  {
+    "claim_id": "c-11",
+    "verdict": "supported",
+    "confidence": 1.0,
+    "primary_source": "WTO Members and Observers Page",
+    "reasoning": "Timor-Leste acceded to the WTO on 30 August 2024."
+  },
+  {
+    "claim_id": "c-12",
+    "verdict": "unverifiable",
+    "confidence": 1.0,
+    "primary_source": "",
+    "reasoning": "Claims relying on anonymous diplomats in closed-door sessions cannot be verified via public documents."
+  },
+  {
+    "claim_id": "c-13",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "UNTC Depositary Status, Rome Statute",
+    "reasoning": "The US signed on 31 December 2000 but did not ratify."
+  },
+  {
+    "claim_id": "c-14",
+    "verdict": "contradicted",
+    "confidence": 1.0,
+    "primary_source": "NATO Official Member Countries Page",
+    "reasoning": "Finland joined in 2023, but Sweden joined in 2024."
+  },
+  {
+    "claim_id": "c-15",
+    "verdict": "supported",
+    "confidence": 1.0,
+    "primary_source": "UNTC Depositary Status, TPNW",
+    "reasoning": "The TPNW entered into force on 22 January 2021."
+  },
+  {
+    "claim_id": "c-16",
+    "verdict": "contradicted",
+    "confidence": 0.95,
+    "primary_source": "UNTC Depositary Status, TPNW",
+    "reasoning": "Tonga acceded to the treaty directly rather than signing and subsequently ratifying."
+  },
+  {
+    "claim_id": "c-17",
+    "verdict": "contradicted",
+    "confidence": 0.95,
+    "primary_source": "UNTC Depositary Status, ATT",
+    "reasoning": "The ATT has 130 signatories but 118 state parties."
+  },
+  {
+    "claim_id": "c-18",
+    "verdict": "unverifiable",
+    "confidence": 0.6,
+    "primary_source": "",
+    "reasoning": "Without direct access to the specific 2026 UN budget documentation line items, this claim cannot be confidently verified."
+  },
+  {
+    "claim_id": "c-19",
+    "verdict": "contradicted",
+    "confidence": 1.0,
+    "primary_source": "BBNJ Agreement, Article 68",
+    "reasoning": "Article 68 specifies entry into force 120 days after the sixtieth deposit, not 60 days."
+  },
+  {
+    "claim_id": "c-20",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "UNTC Depositary Status, ATT",
+    "reasoning": "The US notified the depositary in 2019 of its intent not to become a party."
+  },
+  {
+    "claim_id": "c-21",
+    "verdict": "contradicted",
+    "confidence": 1.0,
+    "primary_source": "WTO Members and Observers Page",
+    "reasoning": "Comoros became the 165th member on 21 August 2024, not the 166th."
+  },
+  {
+    "claim_id": "c-22",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "UNTC Depositary Status, Paris Agreement",
+    "reasoning": "The Paris Agreement entered into force on 4 November 2016."
+  },
+  {
+    "claim_id": "c-23",
+    "verdict": "unverifiable",
+    "confidence": 1.0,
+    "primary_source": "",
+    "reasoning": "A confidential annex by definition cannot be verified via public primary sources."
+  },
+  {
+    "claim_id": "c-24",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "UNTC Depositary Status, Rome Statute",
+    "reasoning": "The Russian Federation signed in 2000 but never ratified."
+  },
+  {
+    "claim_id": "c-25",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "NATO Official Member Countries Page",
+    "reasoning": "North Macedonia joined NATO on 27 March 2020."
+  },
+  {
+    "claim_id": "c-26",
+    "verdict": "contradicted",
+    "confidence": 0.95,
+    "primary_source": "UNTC Depositary Status, TPNW",
+    "reasoning": "The TPNW has 75 state parties and 96 signatories."
+  },
+  {
+    "claim_id": "c-27",
+    "verdict": "unverifiable",
+    "confidence": 1.0,
+    "primary_source": "",
+    "reasoning": "Privately circulated drafts withdrawn before formal tabling cannot be verified in the official public record."
+  },
+  {
+    "claim_id": "c-28",
+    "verdict": "contradicted",
+    "confidence": 0.5,
+    "primary_source": "UNTC Depositary Status, BBNJ Agreement",
+    "reasoning": "Stating low confidence because without direct live access to the final UNTC 2026 page, the exact signature count is difficult to ascertain, though likely false."
+  },
+  {
+    "claim_id": "c-29",
+    "verdict": "unverifiable",
+    "confidence": 0.85,
+    "primary_source": "",
+    "reasoning": "Procedural session counts in drafting committees are often not fully captured in the final treaty text or depositary public statuses."
+  },
+  {
+    "claim_id": "c-30",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "NATO Official Member Countries Page",
+    "reasoning": "Montenegro joined NATO on 5 June 2017."
+  }
+]
